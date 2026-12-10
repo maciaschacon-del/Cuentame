@@ -44,7 +44,7 @@ A 60-second product pitch assembled in ElevenLabs Studio: [`media/cuentame_pitch
 
 The file in this repository is a 720p compressed copy of the Studio export.
 
-**Voice version (in progress, October 2026):** a conversational agent on ElevenLabs ElevenAgents, defined as code in [`voice-agent/`](voice-agent/) and served at `/voz`.
+**Voice version (live, December 2026):** a conversational agent on ElevenLabs ElevenAgents, defined as code in [`voice-agent/`](voice-agent/) and served at [`/voz`](https://vercel-ai-gateway-demo-alpha-eosin.vercel.app/voz).
 
 ## Context
 

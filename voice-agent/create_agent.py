@@ -26,7 +26,7 @@ import urllib.request
 API_BASE = os.environ.get("ELEVENLABS_API_BASE", "https://api.elevenlabs.io")
 AGENT_NAME = "Cuéntame Voz"
 TOOL_NAME = "mostrar_cuento"
-VOICE_SEARCH = os.environ.get("CUENTAME_VOICE_NAME", "Amaf")
+VOICE_SEARCH = os.environ.get("CUENTAME_VOICE_NAME", "Luz Dary")
 
 # Tried in order: expressive first, then faster multilingual fallbacks.
 TTS_MODELS = ["eleven_v3_conversational", "eleven_flash_v2_5", "eleven_turbo_v2_5"]
