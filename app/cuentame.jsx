@@ -238,6 +238,7 @@ function Welcome({ onStart, musicOn, toggleMusic, night, T, S }) {
           Para niños de 4 a 8 años · 10 minutos al día
         </div>
         <button style={S.btn()} onClick={onStart}>{night?'🌙 Empezar el cuento de hoy':'✨ Empezar nuestra historia'}</button>
+        <a href="/voz" style={{...S.btnOut,marginTop:10,display:'block',textAlign:'center',textDecoration:'none',boxSizing:'border-box'}}>🎙️ Probar la versión en voz</a>
         <button style={{...S.btnOut,marginTop:10}} onClick={toggleMusic}>
           {musicOn?(night?'🔇 Silenciar':'🔇 Silenciar música'):(night?'🎵 Activar música nocturna':'🎵 Activar música de fondo')}
         </button>
